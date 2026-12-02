@@ -1,90 +1,108 @@
-<h1 align="center">Hi 👋, I'm Priyanka</h1>
-<h3 align="center">Data Analyst & AI/ML Developer</h3>
+# Hi, I'm Priyanka 👋
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Delight-In&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-</p>
+### AI Engineer | Generative AI | LLM Applications | RAG | Python
 
----
+I build intelligent applications that solve practical problems using Machine Learning, Large Language Models, Retrieval-Augmented Generation (RAG), and AI Agent architectures.
 
-## 🚀 About Me
-
-- 🎓 Passionate about **Artificial Intelligence, Machine Learning, and Data Analytics**
-- 📊 Currently building projects in **Python, Data Science, Deep Learning, and AI Applications**
-- 🌱 Exploring **LLMs, AI Agents, NLP, and Data Analytics**
-- 💡 Interested in solving real-world problems using AI
-- 📚 Continuously learning and improving through hands-on projects
+My work focuses on developing AI-powered systems, building backend services, integrating language models, and transforming complex workflows into practical software solutions.
 
 ---
 
-## 🛠️ Tech Stack
+## About Me
 
-### 💻 Languages
-- Python
-- JavaScript
-- SQL
+- Building AI-powered applications and intelligent agents.
+- Working with LLMs, RAG pipelines, GraphRAG, and local language models.
+- Developing backend services and APIs using Python and FastAPI.
+- Experienced in data analysis, machine learning, NLP, and data engineering.
+- Interested in reliable, scalable, and production-oriented AI systems.
 
-### 🤖 AI/ML & Data Science
-- TensorFlow
-- Keras
-- Scikit-learn
-- Pandas
-- NumPy
-- OpenCV
-- Matplotlib
+## Technical Skills
 
-### 🌐 Web & Tools
-- Git & GitHub
-- Flask
-- Streamlit
-- Jupyter Notebook
+**Languages**
+- Python, SQL, JavaScript
 
----
+**AI / Machine Learning**
+- Machine Learning, Deep Learning, NLP
+- Transformers, LLMs, Model Evaluation
+- TensorFlow, PyTorch, Scikit-learn
 
-## 📌 Featured Projects
+**Generative AI**
+- Retrieval-Augmented Generation (RAG)
+- GraphRAG and Knowledge Graphs
+- AI Agents and LLM Orchestration
+- Prompt Engineering and Structured Outputs
+- Ollama and Local LLM Deployment
+- LangChain
 
-### 🔹 AI & Machine Learning
-- 🤖 **AI-ChatBot** – AI-powered chatbot using Python
-- 🎭 **DeepFake_Detection** – Deepfake video/image detection using deep learning
-- 🧠 **Research-AI-Agent** – AI research assistant project
-- 🛡️ **Phishing-Classifier** – ML model to detect phishing websites
-- 📄 **Text-Summarizer-Project** – NLP-based text summarization system
+**Backend & Databases**
+- FastAPI, Flask, REST APIs
+- MongoDB, PostgreSQL, MySQL
+- ChromaDB, FAISS
 
-### 🔹 Computer Vision
-- ✋ **Sign-Language-Project** – Sign language recognition system
-- 🐔 **Chicken-Disease-Classification-Project** – Disease classification using image processing
-- 🐾 **Animal-Classification** – Animal image classification model
-- 🌟 **Which-Celebrity-You-Look-Like** – Face similarity & celebrity matching system
-
-### 🔹 Data Science & Prediction
-- 📦 **Shipment-Price-Prediction** – Predicting shipment costs using ML
-- ⚙️ **Sensor-Fault-Detection** – Industrial sensor fault detection system
-- 🛍️ **Myntra-Scraper-Project** – E-commerce web scraping & data analysis
-
-### 🔹 Web Projects
-- 🏠 **Airbnb-Clone** – Airbnb-inspired web application
+**Data & Engineering**
+- Pandas, NumPy, Data Processing
+- Git, GitHub, Linux, Docker
+- Data Analysis, ETL Pipelines
 
 ---
 
-## 📈 GitHub Stats
+## Featured Projects
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Delight-In&theme=tokyonight" alt="streak" />
-</p>
+### 1. Enterprise AI & Intelligent Systems
+
+**Research AI Agent**
+- AI-powered research and information processing.
+- Focus on agent workflows and intelligent task execution.
+
+### 2. Full-Stack Development
+
+**Veyra — Multilingual Learning Platform**
+- Full-stack application development.
+- React, TypeScript, Node.js and MongoDB.
+
+[View Repository](https://github.com/Delight-In/Veyra)
+
+### 3. Applied Machine Learning
+
+**Sensor Fault Detection**
+- Machine learning application for industrial sensor fault prediction.
+- Python-based ML pipeline and application structure.
+
+[View Repository](https://github.com/Delight-In/Sensor-Fault-Detection)
+
+### 4. Natural Language Processing
+
+**Text Summarization**
+- NLP-based text summarization application.
+- Model development and application implementation.
+
+[View Repository](https://github.com/Delight-In/Text-Summarizer-Project)
+
+### 5. Computer Vision
+
+**DeepFake Detection**
+- Deep learning-based image classification.
+- InceptionV3-based model experimentation.
+
+[View Repository](https://github.com/Delight-In/DeepFake_Detection)
 
 ---
 
-## 🌟 Current Focus
+## Current Focus
 
-- Data Analytics & Visualization
-- AI Interview Systems
-- Deep Learning & Computer Vision
-- AI Agents & Automation
-- NLP & Generative AI
+- Building reliable AI Agent architectures.
+- Improving RAG retrieval and answer-generation quality.
+- Exploring GraphRAG and knowledge graph integration.
+- Working with local LLMs and model optimization.
+- Developing scalable AI applications and backend systems.
 
 ---
 
-> “Code is like humor. When you have to explain it, it’s bad.” – Cory House
+## Connect With Me
 
-⭐ *Thanks for visiting my profile! Feel free to explore my repositories and connect with me.*
+- GitHub: [@Delight-In](https://github.com/Delight-In)
+- LinkedIn: [Add LinkedIn Profile URL](#)
 
+---
+
+*Question Everything. Understand Deeply. Build Intelligently.*
