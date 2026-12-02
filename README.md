@@ -101,7 +101,7 @@ My work focuses on developing AI-powered systems, building backend services, int
 ## Connect With Me
 
 - GitHub: [@Delight-In](https://github.com/Delight-In)
-- LinkedIn: [Add LinkedIn Profile URL](linkedin.com/priyanka-axioms)
+- LinkedIn: [LinkedIn Profile](linkedin.com/priyanka-axioms)
 
 ---
 
